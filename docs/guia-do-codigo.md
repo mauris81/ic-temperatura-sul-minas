@@ -321,7 +321,7 @@ git push                           # envia para o GitHub
 
 No VS Code dá para fazer o mesmo pela aba **Source Control** (o ícone de ramificação na barra da esquerda): escreva a mensagem, clique em *Commit* e depois em *Sync Changes*.
 
-**Autoria.** Os commits têm você como autor (Mauris81 <maurisribas@gmail.com>), porque usam a configuração do Git deste computador. O Claude aparece só na última linha da mensagem, "Colaboração: Claude (Anthropic)", que o GitHub não trata como coautoria.
+**Autoria.** Os commits têm você como autor (Mauris81 <maurisribas@gmail.com>), porque usam a configuração do Git deste computador.
 
 **O que não vai para o GitHub.** O arquivo `.gitignore` lista o que o Git ignora: a pasta `.venv` (pesada e recriável com `pip install`), o `relatorio.html` (o Connect Cloud gera o seu) e configurações locais como `.vscode/`. Senhas e tokens nunca devem ser commitados; por isso o token do INMET fica numa variável de ambiente.
 

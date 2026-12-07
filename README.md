@@ -96,4 +96,4 @@ Connect Cloud (*Credentials → + → Posit Connect Cloud*) e clique em **Deploy
 
 ## Créditos
 
-Autoria: Mauris81 (Iniciação Científica). Colaboração: Claude (Anthropic), na pesquisa das APIs, no código e na documentação.
+Autoria: Mauris81 (Iniciação Científica).
